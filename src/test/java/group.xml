@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Suite">
+<suite-files>
+<suite-file path ="TstNGEdge.xml"/>
+<suite-file path="With_test_case.xml"/>
+</suite-files>
+  <!-- Test -->
+</suite> <!-- Suite -->
